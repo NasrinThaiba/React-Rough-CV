@@ -1,0 +1,32 @@
+.header-section {
+  background-color: #0d3448;   /* Deep navy blue */
+  color: #ffffff;
+  padding: 30px;
+  text-align: center;
+  border-radius: 6px 6px 0 0;
+}
+
+.header-section h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.contact-row {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+}
+
+.contact-item i {
+  font-size: 1.1rem;
+}

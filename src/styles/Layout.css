@@ -1,0 +1,146 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #222;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+.cv-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #f4f4f4;
+  padding: 20px;
+  gap: 20px;
+}
+
+.cv-editor {
+  max-width: 560px;          
+  flex: 0 0 38%;        
+  background: #1f2937;
+  padding: 20px;
+  color: white;
+  border-radius: 10px;
+  overflow-y: auto;
+}
+
+.cv-preview {
+  flex: 1;               
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  overflow-y: auto;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.cv-editor h1{
+  font-size: 28px;
+  padding: 10px 0;
+  margin: 0 0 10px;
+}
+
+.cv-preview h1{
+  font-size: 32px;
+  margin: 0 0 20px;
+}
+
+
+@media (max-width: 1200px) {
+  .cv-editor {
+    flex-basis: 42%;       
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .cv-editor {
+    flex-basis: 45%;
+    width: 340px;      
+  }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+  .cv-container {
+    flex-direction: row;
+    gap: 16px;
+  }
+  .cv-editor {
+    flex: 0 0 46%;
+    max-width: none;      
+  }
+  .cv-preview {
+    flex: 1;
+  }
+}
+/* 
+@media (max-width: 768px) {
+  .cv-container {
+    flex-direction: column;   
+  }
+  .cv-editor,
+  .cv-preview {
+    width: 100%;
+    min-height: auto;
+  }
+  .cv-preview h1 {
+    font-size: 28px;
+  }
+  .cv-editor h1 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cv-preview,
+  .cv-editor {
+    padding: 15px;
+  }
+  .cv-preview h1 {
+    font-size: 24px;
+  }
+} */
+
+
+@media (max-width: 599px) {
+  .cv-container {
+    flex-direction: column;  
+    gap: 12px;               
+    padding: 16px;           
+  }
+  .cv-editor,
+  .cv-preview {
+    width: 100%;
+    min-height: auto;
+  }
+  .cv-editor {
+    padding: 16px;           
+  }
+  .cv-preview {
+    padding: 18px;
+  }
+  .cv-preview h1 {
+    font-size: 24px;
+  }
+  .cv-editor h1 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cv-container {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .cv-editor,
+  .cv-preview {
+    border-radius: 8px;
+  }
+}
